@@ -1,0 +1,30 @@
+POST /courses HTTP/1.1
+Host: localhost:3000
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI3ZjA0ZmFmZS0xZjZlLTQ3NmQtODI4MC02MzJkNDkxYzE5ZDMiLCJyb2xlIjoibWFuYWdlciIsImlhdCI6MTc1NTI4NTM3N30.SVxIh3XOYFHMyFvUNuzbNCbDNq69xCSfQCgkTJFWagM
+
+{
+    "title": "Curso de Teste2222"
+}
+
+###
+
+GET /courses
+Host: localhost:3000
+
+###
+
+GET /courses/4180bd94-28a9-4650-b4f7-5246965bfabd HTTP/1.1
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI3ZjA0ZmFmZS0xZjZlLTQ3NmQtODI4MC02MzJkNDkxYzE5ZDMiLCJyb2xlIjoibWFuYWdlciIsImlhdCI6MTc1NTI4NTM3N30.SVxIh3XOYFHMyFvUNuzbNCbDNq69xCSfQCgkTJFWagM
+Host: localhost:3000
+
+###
+
+POST /sessions HTTP/1.1
+Host: localhost:3000
+Content-Type: application/json
+
+{
+    "email": "Isabella_Braga55@live.com",
+    "password": "123456"
+}
